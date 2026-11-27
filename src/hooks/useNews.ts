@@ -10,7 +10,7 @@ export function useNews() {
     if (isRefresh) setRefreshing(true);
     else setStatus('loading');
     try {
-      const res = await fetch('https://newsapi.org/v2/everything?q=tesla&from=2026-10-27&sortBy=publishedAt&apiKey=62b2ce0bf6db44e996276b70636c1bbc');
+      const res = await fetch('');
       const json = await res.json();
 
       const mapped: NewsItem[] = (json.articles || []).map((a: any) => ({
