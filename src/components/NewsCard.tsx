@@ -1,7 +1,7 @@
 import { View, Text, Image, StyleSheet } from 'react-native';
 import type { NewsItem } from '../types/news';
 
-export default function NewsCard({ item }: { item: NewsItem }) {
+export default function NewsCard({ item }: { item: any }) {
     const date = new Date(item.published_at).toLocaleDateString('en-GB', { day: '2-digit', month: 'short' });
     return (
         <View style={styles.newsCard}>

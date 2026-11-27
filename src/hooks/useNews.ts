@@ -10,10 +10,9 @@ export function useNews() {
     if (isRefresh) setRefreshing(true);
     else setStatus('loading');
     try {
-      const res = await fetch('https://gnews.io/api/v4/top-headlines?category=general&lang=en&apikey=3b57c1526f0aa35b3b4255e9ed98dba4');
+      const res = await fetch('https://newsapi.org/v2/everything?q=tesla&from=2026-10-27&sortBy=publishedAt&apiKey=62b2ce0bf6db44e996276b70636c1bbc');
       const json = await res.json();
 
-      // МІНЕ ОСЫ ЖЕР - АУДАРУ
       const mapped: NewsItem[] = (json.articles || []).map((a: any) => ({
         id: a.url,
         title: a.title,

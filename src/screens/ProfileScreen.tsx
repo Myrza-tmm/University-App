@@ -372,8 +372,8 @@ const styles = StyleSheet.create({
     },
     
     menuText: { 
-        fontSize: 14, 
-        fontWeight: '600', 
+      fontSize: 14, 
+      fontWeight: '600', 
     },
     
     arrow: { 
