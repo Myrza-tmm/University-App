@@ -10,7 +10,7 @@ export function useNews() {
     if (isRefresh) setRefreshing(true);
     else setStatus('loading');
     try {
-      const res = await fetch('');
+      const res = await fetch('https://newsapi.org/v2/top-headlines?country=us&category=business&apiKey=62b2ce0bf6db44e996276b70636c1bbc');
       const json = await res.json();
 
       const mapped: NewsItem[] = (json.articles || []).map((a: any) => ({
